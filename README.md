@@ -29,7 +29,7 @@ Almost everything lives in **`src/content/data.json`**:
 | `archive` | `books`, `screen`, `interests` |
 | `speaking`, `achievements` | Ledgers grouped by year |
 
-Static files (résumé PDF, project images) go in `public/` — e.g. `public/resume.pdf` is served at `/resume.pdf`.
+Static files (résumé PDF, project images) go in `public/` — e.g. `public/Raufu-Abdulrahman-Resume.pdf` is served at `/Raufu-Abdulrahman-Resume.pdf` (set in `site.resume`).
 
 Top-nav sections live in `src/nav.js`.
 

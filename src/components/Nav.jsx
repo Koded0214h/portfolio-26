@@ -4,6 +4,12 @@ import data from '../content.js'
 import { NAV } from '../nav.js'
 import { Ball, Icon } from './Icons.jsx'
 
+// Contact icons in the nav: the socials, plus WhatsApp from the footer list.
+const CONTACTS = [
+  ...data.site.socials,
+  ...(data.site.footer?.extra ?? []).filter((s) => s.icon === 'whatsapp'),
+]
+
 export default function Nav() {
   const [open, setOpen] = useState(false)
   const { pathname } = useLocation()
@@ -42,7 +48,7 @@ export default function Nav() {
 
       <div className="nav-right">
         <ul className="nav-icons" aria-label="Contact">
-          {data.site.socials.map((s) => (
+          {CONTACTS.map((s) => (
             <li key={s.label}>
               <a href={s.url} aria-label={s.label} title={s.label} {...(s.url.startsWith('mailto:') ? {} : { target: '_blank', rel: 'noreferrer' })}>
                 <Icon name={s.icon} />
@@ -68,7 +74,7 @@ export default function Nav() {
           ))}
         </ul>
         <ul className="nav-panel-icons">
-          {data.site.socials.map((s) => (
+          {CONTACTS.map((s) => (
             <li key={s.label}>
               <a href={s.url} {...(s.url.startsWith('mailto:') ? {} : { target: '_blank', rel: 'noreferrer' })}>
                 <Icon name={s.icon} /> {s.label}
