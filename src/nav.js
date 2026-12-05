@@ -8,16 +8,3 @@ export const NAV = [
   { path: '/archive', label: 'Archive' },
   { path: '/about', label: 'About' },
 ]
-
-const TITLES = {
-  '/experience': 'Experience',
-  '/skills': 'Skills',
-  '/achievements': 'Achievements',
-  '/contact': 'Résumé & contact',
-}
-
-export function titleFor(pathname) {
-  const hit = NAV.find((n) => pathname.startsWith(n.path))
-  if (hit) return hit.label
-  return Object.entries(TITLES).find(([p]) => pathname.startsWith(p))?.[1]
-}

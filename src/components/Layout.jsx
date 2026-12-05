@@ -5,15 +5,26 @@ import { Icon } from './Icons.jsx'
 import CourtAscii from './CourtAscii.jsx'
 import Lightbox from './Lightbox.jsx'
 import data from '../content.js'
-import { titleFor } from '../nav.js'
+import { seoFor } from '../seo.js'
 
 export default function Layout() {
   const { pathname, hash } = useLocation()
 
   useEffect(() => {
     if (!hash) window.scrollTo(0, 0)
-    const t = titleFor(pathname)
-    document.title = t ? `${t} — ${data.site.name}` : `${data.site.name} — ${data.site.tagline}`
+    // keep the head in step with the page (the build writes the same values
+    // into each page's HTML for crawlers; this covers moving around in-app)
+    const s = seoFor(pathname)
+    document.title = s.title
+    const set = (sel, attr, value) => {
+      const el = document.head.querySelector(sel)
+      if (el && value) el.setAttribute(attr, value)
+    }
+    set('meta[name="description"]', 'content', s.description)
+    set('meta[property="og:title"]', 'content', s.title)
+    set('meta[property="og:description"]', 'content', s.description)
+    set('link[rel="canonical"]', 'href', s.canonical)
+    set('meta[property="og:url"]', 'content', s.canonical)
   }, [pathname, hash])
 
   return (

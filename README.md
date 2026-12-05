@@ -35,4 +35,20 @@ Top-nav sections live in `src/nav.js`.
 
 ## Deploying
 
-It's a single-page app with client-side routing, so the host must serve `index.html` for unknown paths (Netlify `_redirects`, Vercel rewrites, etc.).
+Deployed on Vercel with the settings in `vercel.json`. Every page is a real HTML file, so no catch-all rewrite is needed: unknown addresses get `404.html` with a 404 status. Don't add a rewrite to `index.html`, or missing pages would return 200.
+
+## SEO and link previews
+
+`npm run build` builds the site, then renders every page to its own HTML file
+(`scripts/prerender.mjs`), so search engines and WhatsApp/X/LinkedIn see each
+page's real content and tags without running JavaScript. It also writes
+`sitemap.xml`, `robots.txt` and `404.html`.
+
+- **`src/seo.js`** holds the canonical address (`SITE.url`), every page's title
+  and description, and the structured data. New projects and articles in
+  `data.json` get their pages, tags and sitemap entries automatically.
+- **`vercel.json`** sets clean URLs (`/projects`, no `.html`, no trailing
+  slash), redirects from the old site's addresses, and asset caching.
+- Articles published on dev.to keep a small stand-in page here marked
+  `noindex`; an article whose text lives in this repo becomes a full,
+  indexed page with BlogPosting data.

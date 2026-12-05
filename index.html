@@ -3,35 +3,17 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Koded — I think a lot and code just as much. Engineering, ideas, an archive and a record." />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet" />
     <meta name="theme-color" content="#14110E" />
-    <!-- Link previews (WhatsApp, X, LinkedIn, Slack, iMessage, Discord...).
-         %SITE_URL% is filled in at build time by vite.config.js: link previews need
-         the site's full address. -->
-    <link rel="canonical" href="%SITE_URL%/" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Koded" />
-    <meta property="og:locale" content="en_NG" />
-    <meta property="og:url" content="%SITE_URL%/" />
-    <meta property="og:title" content="Koded, software engineer" />
-    <meta property="og:description" content="I think a lot and code just as much. Backend and distributed systems from Lagos, plus projects, writing and talks." />
-    <meta property="og:image" content="%SITE_URL%/og-preview.jpg" />
-    <meta property="og:image:secure_url" content="%SITE_URL%/og-preview.jpg" />
-    <meta property="og:image:type" content="image/jpeg" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Koded walking past green stadium seats beside the line: i think a lot and code just as much." />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@coder0214h" />
-    <meta name="twitter:creator" content="@coder0214h" />
-    <meta name="twitter:title" content="Koded, software engineer" />
-    <meta name="twitter:description" content="I think a lot and code just as much. Backend and distributed systems from Lagos, plus projects, writing and talks." />
-    <meta name="twitter:image" content="%SITE_URL%/og-preview.jpg" />
-    <meta name="twitter:image:alt" content="Koded walking past green stadium seats beside the line: i think a lot and code just as much." />
+    <!-- SEO: each page's title, description, canonical, link-preview tags and
+         structured data go here. scripts/prerender.mjs fills it in at build
+         time from src/seo.js; the title below is only for the dev server. -->
+    <!--seo-head-->
+    <title>Koded</title>
+    <!--/seo-head-->
     <script>
       (function () {
         // The site is dark only.
@@ -76,7 +58,6 @@
       @media (prefers-reduced-motion: reduce) { #boot * { animation: none !important; } }
     </style>
     <link rel="preload" as="image" type="image/webp" href="/hero.webp" fetchpriority="high" />
-    <title>Koded</title>
   </head>
   <body>
     <div id="boot" role="status" aria-label="Loading">
