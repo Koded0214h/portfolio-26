@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { formatMonth } from '../content.js'
+import { formatMonth, pic } from '../content.js'
 import { Ball } from './Icons.jsx'
 
 // Experience as a run of huge company names. As you scroll, the hero's
@@ -117,8 +117,8 @@ export default function Career({ items, resume, as: H = 'h3', compact = false })
             </div>
             {/* a photo from the job, as a small tilted print */}
             {e.photo && (
-              <a className="job-photo" href={e.photo} target="_blank" rel="noreferrer" style={{ '--tilt': i % 2 ? '-3deg' : '3deg' }}>
-                <img src={e.photo} alt={e.photoAlt ?? ''} loading="lazy" />
+              <a className="job-photo" href={pic(e.photo)} target="_blank" rel="noreferrer" style={{ '--tilt': i % 2 ? '-3deg' : '3deg' }}>
+                <img src={pic(e.photo, 'sm')} alt={e.photoAlt ?? ''} loading="lazy" decoding="async" />
               </a>
             )}
           </div>

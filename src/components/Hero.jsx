@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import data from '../content.js'
+import data, { pic } from '../content.js'
 import { Ball } from './Icons.jsx'
 import { playBallRun } from './ballRun.js'
 import Hoop from './Hoop.jsx'
@@ -109,7 +109,7 @@ export default function Hero() {
   return (
     <section className="hero" aria-labelledby="hero-title">
       <div className="hero-media">
-        <img src={hero.image} alt={hero.imageAlt} fetchPriority="high" />
+        <img src={pic(hero.image)} alt={hero.imageAlt} fetchPriority="high" decoding="async" />
       </div>
       <Hoop />
 

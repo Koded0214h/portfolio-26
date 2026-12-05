@@ -3,6 +3,7 @@ import { Outlet, useLocation } from 'react-router-dom'
 import Nav from './Nav.jsx'
 import { Icon } from './Icons.jsx'
 import CourtAscii from './CourtAscii.jsx'
+import Lightbox from './Lightbox.jsx'
 import data from '../content.js'
 import { titleFor } from '../nav.js'
 
@@ -23,6 +24,7 @@ export default function Layout() {
         <Outlet />
       </main>
       <Footer />
+      <Lightbox />
     </div>
   )
 }

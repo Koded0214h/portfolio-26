@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { useMemo } from 'react'
 import { marked } from 'marked'
+import { pic } from '../content.js'
 
 export function PageHead({ title, lede, children }) {
   return (
@@ -53,7 +54,7 @@ export function Empty({ children }) {
 // stack becomes a node, wired in sequence like a request path.
 export function Plate({ project }) {
   if (project.image) {
-    return <img className="plate plate-img" src={project.image} alt="" loading="lazy" />
+    return <img className="plate plate-img" src={pic(project.image, 'md')} alt="" loading="lazy" decoding="async" />
   }
   const nodes = project.stack ?? []
   const w = 600

@@ -1,4 +1,4 @@
-import { formatDate } from '../content.js'
+import { formatDate, pic } from '../content.js'
 
 // Talks with a photo get the big treatment: the photo from the room on one
 // side, what the session was about on the other.
@@ -8,8 +8,8 @@ export function TalkFeature({ t, as: H = 'h3' }) {
   const meta = [t.event, t.location, formatDate(t.date)].filter(Boolean).join(', ')
   return (
     <article className="talk">
-      <a className="talk-photo" href={t.photo} target="_blank" rel="noreferrer" aria-label={`Open the photo: ${t.photoAlt}`}>
-        <img src={t.photo} alt={t.photoAlt} loading="lazy" />
+      <a className="talk-photo" href={pic(t.photo)} target="_blank" rel="noreferrer" aria-label={`Open the photo: ${t.photoAlt}`}>
+        <img src={pic(t.photo, 'md')} alt={t.photoAlt} loading="lazy" decoding="async" />
       </a>
       <div className="talk-body">
         <p className="talk-kind">{t.kind}</p>

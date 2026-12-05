@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
-import data from '../content.js'
+import data, { pic } from '../content.js'
 
 // Recognitions on the home page: the headline award set big, then the
 // hackathon placings as big numerals. Data: data.json → achievements
@@ -10,8 +10,8 @@ import data from '../content.js'
 function Print({ a, className = '' }) {
   if (!a.photo) return null
   return (
-    <a className={`aw-photo ${className}`} href={a.photo} target="_blank" rel="noreferrer" aria-label={`Photo: ${a.photoAlt ?? a.title}`}>
-      <img src={a.photo} alt={a.photoAlt ?? ''} loading="lazy" />
+    <a className={`aw-photo ${className}`} href={pic(a.photo)} target="_blank" rel="noreferrer" aria-label={`Photo: ${a.photoAlt ?? a.title}`}>
+      <img src={pic(a.photo, 'sm')} alt={a.photoAlt ?? ''} loading="lazy" decoding="async" />
     </a>
   )
 }

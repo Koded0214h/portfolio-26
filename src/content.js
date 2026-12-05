@@ -40,4 +40,12 @@ export function formatMonth(iso) {
 
 export const byDateDesc = (a, b) => String(b.date ?? '').localeCompare(String(a.date ?? ''))
 
+// Photos are listed in data.json as their original .jpg/.png; the site loads
+// the WebP copies made by scripts/optimize-images.sh. size: 'sm' (480px
+// wide), 'md' (960px) or '' (full size, at most 1600px).
+export function pic(src, size = '') {
+  if (!src || !/^\/.*\.(jpe?g|png)$/i.test(src)) return src
+  return src.replace(/\.(jpe?g|png)$/i, size ? `-${size}.webp` : '.webp')
+}
+
 export default data

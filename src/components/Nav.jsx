@@ -27,7 +27,13 @@ export default function Nav() {
     if (!open) return
     const onKey = (e) => e.key === 'Escape' && setOpen(false)
     document.addEventListener('keydown', onKey)
-    return () => document.removeEventListener('keydown', onKey)
+    // the page underneath stays put while the menu is open
+    const { overflow } = document.documentElement.style
+    document.documentElement.style.overflow = 'hidden'
+    return () => {
+      document.removeEventListener('keydown', onKey)
+      document.documentElement.style.overflow = overflow
+    }
   }, [open])
 
   return (
@@ -63,25 +69,39 @@ export default function Nav() {
           aria-controls="nav-panel"
           onClick={() => setOpen((o) => !o)}
         >
-          {open ? 'Close' : 'Menu'}
+          <span className="nav-menu-bars" aria-hidden="true"><i /><i /></span>
+          <span className="nav-menu-word">{open ? 'Close' : 'Menu'}</span>
         </button>
       </div>
 
+      {/* Phones: a full-screen sheet with the sections in big type, then
+          every way to reach me, then the résumé. */}
       <div className="nav-panel" id="nav-panel" hidden={!open}>
-        <ul>
-          {NAV.map((n) => (
-            <li key={n.path}><NavLink to={n.path}>{n.label}</NavLink></li>
-          ))}
-        </ul>
-        <ul className="nav-panel-icons">
-          {CONTACTS.map((s) => (
-            <li key={s.label}>
-              <a href={s.url} {...(s.url.startsWith('mailto:') ? {} : { target: '_blank', rel: 'noreferrer' })}>
-                <Icon name={s.icon} /> {s.label}
-              </a>
+        <ul className="nav-panel-links">
+          {[{ path: '/', label: 'Home' }, ...NAV].map((n, k) => (
+            <li key={n.path} style={{ '--k': k }}>
+              <NavLink to={n.path} end={n.path === '/'}>
+                <Ball className="nav-panel-ball" />
+                {n.label}
+              </NavLink>
             </li>
           ))}
         </ul>
+        <div className="nav-panel-foot">
+          <p className="nav-panel-say">Say hi</p>
+          <ul className="nav-panel-icons">
+            {CONTACTS.map((s) => (
+              <li key={s.label}>
+                <a href={s.url} aria-label={s.label} title={s.label} {...(s.url.startsWith('mailto:') ? {} : { target: '_blank', rel: 'noreferrer' })}>
+                  <Icon name={s.icon} />
+                </a>
+              </li>
+            ))}
+          </ul>
+          {data.site.resume && (
+            <a className="nav-panel-cv" href={data.site.resume} target="_blank" rel="noreferrer">See my résumé</a>
+          )}
+        </div>
       </div>
     </header>
   )

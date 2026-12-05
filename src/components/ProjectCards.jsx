@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Icon } from './Icons.jsx'
+import { pic } from '../content.js'
 
 // Project cards. Each project can set in data.json:
 //   kind   the black tag floating on the stage ("Deployment CLI")
@@ -51,7 +52,7 @@ function Stage({ p }) {
       {p.image ? (
         <div className="tc-window">
           <span className="tc-window-bar"><i /><i /><i /></span>
-          <img src={p.image} alt="" loading="lazy" />
+          <img src={pic(p.image, 'md')} alt="" loading="lazy" decoding="async" />
         </div>
       ) : (
         <>

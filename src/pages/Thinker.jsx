@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import Mascot from '../components/Mascot.jsx'
 import { Link, useParams } from 'react-router-dom'
-import data, { articleBody, byDateDesc, formatDate, readingTime } from '../content.js'
+import data, { pic, articleBody, byDateDesc, formatDate, readingTime } from '../content.js'
 import { Empty, Filters, Markdown, PageHead, WritingLink } from '../components/bits.jsx'
 import NotFound from './NotFound.jsx'
 
@@ -21,7 +21,7 @@ export function About() {
               <figure className="about-fig about-mascot"><Mascot /></figure>
             ) : s.image ? (
               <figure className="about-fig">
-                <a href={s.image} target="_blank" rel="noreferrer"><img src={s.image} alt={s.imageAlt ?? ''} loading="lazy" /></a>
+                <a href={pic(s.image)} target="_blank" rel="noreferrer"><img src={pic(s.image, 'md')} alt={s.imageAlt ?? ''} loading="lazy" decoding="async" /></a>
               </figure>
             ) : null}
           </section>

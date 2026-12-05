@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { Icon } from './Icons.jsx'
 import { ProjectIcon } from './ProjectCards.jsx'
 import { LOGOS } from './logos.js'
+import { pic } from '../content.js'
 
 // Selected work as one centred card driven by scrolling. The section is
 // tall and the card sticks in place while you scroll through it: each
@@ -142,7 +143,7 @@ export function ProjectCard({ p, i, n, as = 'h2', short = false }) {
   return (
     <li ref={ref} className={`dk-card dk-static${seen ? ' seen' : ''}`} style={{ '--c': p.color ?? 'var(--accent)' }}>
       {p.image && (
-        <div className="dk-bgs" aria-hidden="true"><img src={p.image} alt="" className="on" loading="lazy" /></div>
+        <div className="dk-bgs" aria-hidden="true"><img src={pic(p.image, 'md')} alt="" className="on" loading="lazy" decoding="async" /></div>
       )}
       <div className="dk-wash" aria-hidden="true" />
       <Content p={p} i={i} n={n} as={as} short={short} />
@@ -324,18 +325,22 @@ export default function ProjectDeck({ projects, look = 'ball' }) {
     )
   }, [active])
 
-  // Scroll to the start of project k's stretch (k = n: just past the deck).
-  const goTo = (k) => {
+  // Scroll to project k (k = n: just past the deck). It lands a little way
+  // into the project's stretch, not on the boundary, so small shifts (a
+  // phone's address bar hiding) can't tip it back to the previous one.
+  // smooth: glide there (next project); otherwise jump, so skipping several
+  // projects doesn't play every bounce in between.
+  const goTo = (k, smooth) => {
     const { top, range } = measure()
     const start = wrap.current.getBoundingClientRect().top + window.scrollY - top
-    const to = k < n ? start + (k / (n - 1 + FILL)) * range + 2 : start + range + 1
+    const to = k < n ? start + ((k + FILL * 0.15) / (n - 1 + FILL)) * range : start + range + 1
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    window.scrollTo({ top: to, behavior: reduce ? 'auto' : 'smooth' })
+    window.scrollTo({ top: Math.round(to), behavior: smooth && !reduce ? 'smooth' : 'instant' })
   }
   // Clicking the card moves on to the next project (or past the deck).
   const onCardClick = (e) => {
     if (e.target.closest('a, button')) return
-    goTo(active + 1)
+    goTo(active + 1, true)
   }
 
   const p = projects[active]
@@ -375,7 +380,7 @@ export default function ProjectDeck({ projects, look = 'ball' }) {
               {/* every screenshot sits here; only the current one is visible */}
               <div className="dk-bgs" aria-hidden="true">
                 {projects.map((q, k) =>
-                  q.image ? <img key={q.slug} src={q.image} alt="" className={k === active ? 'on' : undefined} loading="lazy" /> : null
+                  q.image ? <img key={q.slug} src={pic(q.image, 'md')} alt="" className={k === active ? 'on' : undefined} loading="lazy" /> : null
                 )}
               </div>
               <div className="dk-wash" aria-hidden="true" />
@@ -396,7 +401,7 @@ export default function ProjectDeck({ projects, look = 'ball' }) {
                 aria-label={`Show ${q.title}`}
                 aria-current={k === active ? 'true' : undefined}
                 title={q.title}
-                onClick={() => goTo(k)}
+                onClick={() => k !== active && goTo(k)}
               />
             </li>
           ))}
