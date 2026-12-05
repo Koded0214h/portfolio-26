@@ -10,16 +10,17 @@
     <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet" />
     <meta name="theme-color" content="#14110E" />
     <!-- Link previews (WhatsApp, X, LinkedIn, Slack, iMessage, Discord...).
-         %VITE_SITE_URL% comes from .env: these need the live site's full address. -->
-    <link rel="canonical" href="%VITE_SITE_URL%/" />
+         %SITE_URL% is filled in at build time by vite.config.js: link previews need
+         the site's full address. -->
+    <link rel="canonical" href="%SITE_URL%/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Koded" />
     <meta property="og:locale" content="en_NG" />
-    <meta property="og:url" content="%VITE_SITE_URL%/" />
+    <meta property="og:url" content="%SITE_URL%/" />
     <meta property="og:title" content="Koded, software engineer" />
     <meta property="og:description" content="I think a lot and code just as much. Backend and distributed systems from Lagos, plus projects, writing and talks." />
-    <meta property="og:image" content="%VITE_SITE_URL%/og-preview.jpg" />
-    <meta property="og:image:secure_url" content="%VITE_SITE_URL%/og-preview.jpg" />
+    <meta property="og:image" content="%SITE_URL%/og-preview.jpg" />
+    <meta property="og:image:secure_url" content="%SITE_URL%/og-preview.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -29,7 +30,7 @@
     <meta name="twitter:creator" content="@coder0214h" />
     <meta name="twitter:title" content="Koded, software engineer" />
     <meta name="twitter:description" content="I think a lot and code just as much. Backend and distributed systems from Lagos, plus projects, writing and talks." />
-    <meta name="twitter:image" content="%VITE_SITE_URL%/og-preview.jpg" />
+    <meta name="twitter:image" content="%SITE_URL%/og-preview.jpg" />
     <meta name="twitter:image:alt" content="Koded walking past green stadium seats beside the line: i think a lot and code just as much." />
     <script>
       (function () {
