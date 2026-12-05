@@ -1,0 +1,1757 @@
+{
+ "site": {
+  "name": "Koded",
+  "tagline": "I think a lot and code just as much.",
+  "intro": "Software engineer working mostly on backend and distributed systems. Outside of code, I read psychology and philosophy and play a lot of basketball.",
+  "location": "Lagos, Nigeria",
+  "email": "coder0214h@gmail.com",
+  "resume": "/resume.pdf",
+  "socials": [
+   {
+    "label": "Email",
+    "icon": "email",
+    "url": "mailto:coder0214h@gmail.com"
+   },
+   {
+    "label": "GitHub",
+    "icon": "github",
+    "url": "https://github.com/Koded0214h"
+   },
+   {
+    "label": "LinkedIn",
+    "icon": "linkedin",
+    "url": "https://www.linkedin.com/in/koded0214h/"
+   },
+   {
+    "label": "X",
+    "icon": "x",
+    "url": "https://x.com/coder0214h"
+   },
+   {
+    "label": "dev.to",
+    "icon": "devto",
+    "url": "https://dev.to/coder0214h/"
+   }
+  ],
+  "hero": {
+   "image": "/hero.jpg",
+   "imageAlt": "Koded walking past rows of green stadium seats with a laptop under one arm.",
+   "lines": [
+    "i think a lot",
+    "and code just as much."
+   ],
+   "intro": "I'm a software engineer building ==backend and distributed systems==. Off the keyboard I read ==psychology and philosophy==, write about what I learn, and play a lot of ==basketball==.",
+   "big": "code",
+   "hoops": [
+    "lot",
+    "code"
+   ]
+  },
+  "footer": {
+   "line": [
+    "I'm Koded,",
+    "Africa's greatest engineer."
+   ],
+   "extra": [
+    {
+     "label": "WhatsApp",
+     "icon": "whatsapp",
+     "url": "https://wa.me/2347030057130"
+    },
+    {
+     "label": "Koded Labs",
+     "icon": "kodedlabs",
+     "url": "https://kodedlabs.com"
+    }
+   ]
+  }
+ },
+ "now": [
+  {
+   "verb": "Building",
+   "what": "BufferQ, a durable job queue with at-least-once delivery."
+  },
+  {
+   "verb": "Studying",
+   "what": "Consensus protocols, starting with Raft and working towards Paxos."
+  },
+  {
+   "verb": "Reading",
+   "what": "The Collapse of Complex Societies by Joseph Tainter."
+  },
+  {
+   "verb": "Playing",
+   "what": "Pickup runs on weekends, and working on a left-hand finish."
+  }
+ ],
+ "about": {
+  "lede": "I'm a software engineer in Lagos who likes the layer underneath: protocols, databases, queues and the systems banks and payment platforms lean on.",
+  "sections": [
+   {
+    "heading": "How it started",
+    "body": "When I was a kid my mom told me to get off the couch and do something productive. Around then I was watching Game Shakers, kids building games that people actually played, and it clicked that the things I enjoyed were made by real people. With my dad's support I enrolled in a web development course and wrote my first Hello World.\n\nFrom there it became a habit: staying up late writing HTML and CSS, breaking things, working out why they broke, and building them again better.",
+    "image": "/about/age-9.jpg",
+    "imageAlt": "Koded at nine, on a tablet beside a laptop and an Arduino board wired to an LED"
+   },
+   {
+    "heading": "How I work",
+    "body": "I go deep rather than broad. I want to understand the layer below the one I'm using, which is why I've written a transport protocol in Rust, a database engine in Go and a job queue from scratch, mostly to see how they really work.\n\nAt work that means backend systems that have to hold up: fraud detection processing over a million signals a month, OTP infrastructure for partner banks, payment and settlement services, and multi-agent AI backends. I don't stop at \"it works\". I care about why it works and what happens when it breaks.",
+    "image": "/about/thinking.jpg",
+    "imageAlt": "Koded at a hackathon, chin in hand, thinking"
+   },
+   {
+    "heading": "Teaching and community",
+    "body": "I've taught backend engineering, system design and payments integration to more than 100 students, through ECX, AWAKE, StackD and Teenovatex Labs. I've also won eight hackathons, including 1st at the Harvard Health Hackathon and 2nd at GTCO Squad Hackathon 3.0. I study Computer Science at the University of Lagos.",
+    "image": "/about/teaching.jpg",
+    "imageAlt": "Koded teaching at GDG on Campus UNILAG, in front of the slide 'Pretty is not enough'"
+   },
+   {
+    "heading": "What I think about",
+    "body": "Off the keyboard I read psychology and philosophy: why people do what they do, and how we know what we think we know. I play a lot of basketball, and I keep finding that spacing, timing and reading the floor apply just as well to designing systems.",
+    "image": "mascot"
+   }
+  ],
+  "timeline": [
+   {
+    "year": "Age 9",
+    "event": "Wrote my first Hello World after a web development course."
+   },
+   {
+    "year": "2023",
+    "event": "Backend intern at The Bulb Africa: my first code in production."
+   },
+   {
+    "year": "2025",
+    "event": "Searchbox Labs, then Striche.AI, then full-time backend at Skurel."
+   },
+   {
+    "year": "2026",
+    "event": "1st at the Harvard Health Hackathon, 2nd at GTCO Squad Hackathon 3.0."
+   },
+   {
+    "year": "2026",
+    "event": "Backend at GTCO Squad, then software engineering at Cavista."
+   }
+  ]
+ },
+ "projects": [
+  {
+   "slug": "ship",
+   "kind": "Deployment CLI",
+   "color": "#C8F135",
+   "title": "Ship",
+   "year": "2026",
+   "status": "Live",
+   "featured": true,
+   "summary": "Deploys applications from a developer's laptop to their own VPS.",
+   "stack": [
+    "Go",
+    "Docker",
+    "Docker Compose",
+    "Nginx",
+    "SSH",
+    "Claude",
+    "OpenAI",
+    "Gemini"
+   ],
+   "links": {
+    "code": "https://github.com/Koded0214h/ship-it",
+    "live": "https://ship-it.kodedlabs.com"
+   },
+   "image": "/projects/ship.jpg",
+   "caseStudy": {
+    "context": "Ship exists to remove repetitive DevOps work while keeping the VPS, SSH keys, and cloud provider under the developer's control.",
+    "problem": "Developers deploying apps to VPS servers must repeatedly create Dockerfiles, Compose files, Nginx configuration, SSH scripts, environment setup, and health checks.",
+    "architecture": "A Go CLI detects a project stack, chooses either built-in templates or an AI provider, generates and presents a deployment plan, then connects over SSH to build and start Docker containers and Nginx on the server.",
+    "decisions": [
+     {
+      "title": "Template and AI deployment paths",
+      "body": "Ship supports deterministic built-in templates and optional AI providers, avoiding provider lock-in while preserving an offline deployment option."
+     },
+     {
+      "title": "SSH host-key verification",
+      "body": "The CLI checks server keys against known_hosts and rejects changed or unconfirmed hosts, trading convenience for safer remote deployment."
+     }
+    ],
+    "implementation": "Project detection, deployment-plan generation, scoped Docker operations, host-key validation, dry-run previews, health checks, logs, configuration, and failure reporting.",
+    "challenges": [],
+    "outcomes": "40 GitHub stars and 10 forks."
+   },
+   "icon": "rocket",
+   "description": "Ship is a CLI that takes a project from your laptop to a running app on a server you own. It detects the stack, writes the Dockerfile, Compose file and Nginx config from built-in templates or an AI provider you choose, shows you the plan, then deploys over SSH with host-key checks, health checks and logs. 40 stars on GitHub."
+  },
+  {
+   "slug": "koded-stack",
+   "kind": "Browser stack",
+   "color": "#FF5C7A",
+   "title": "The Koded Stack",
+   "year": "2026",
+   "status": "In progress",
+   "featured": true,
+   "summary": "Combines a custom transport protocol, database, CLI, and planned browser.",
+   "stack": [
+    "Rust",
+    "Go",
+    "Tokio",
+    "Cobra",
+    "TLS",
+    "SQLite",
+    "Solana"
+   ],
+   "links": {
+    "code": "https://github.com/Koded0214h/Koded-Stack",
+    "live": ""
+   },
+   "image": "",
+   "caseStudy": {
+    "context": "The Koded Stack proposes replacing parts of the modern browser, database, protocol, and developer-tool infrastructure.",
+    "problem": "Developers depend on large browser and database stacks that were not designed around the project's custom low-latency and constraint-focused goals.",
+    "architecture": "Five layers combine HTTP/K.0 transport, KodedDB storage and querying, a Go CLI, a planned Firefox-based browser, and a native Web3 layer.",
+    "decisions": [
+     {
+      "title": "Custom database storage and query engines",
+      "body": "Typed and semistructured columns, slotted pages, WAL, skip-list memory tables, and B+ trees replace an existing database, trading maturity for control."
+     },
+     {
+      "title": "Browser development split from protocol work",
+      "body": "HTTP/K.0 and database components are implemented first while the browser UI and Web3 layer remain architecture-only work."
+     }
+    ],
+    "implementation": "Rust UDP transport, Go database internals, SQL parsing and execution, Cobra commands, package manifests, and resumable chunk downloads.",
+    "challenges": [],
+    "outcomes": "1 GitHub star."
+   },
+   "icon": "stack",
+   "description": "An alternative web stack built from the transport protocol up, in Rust and Go. HTTP/K.0 is a custom low-latency UDP transport. KodedDB is a database with its own write-ahead log, skip-list memtables, B+ trees and SQL engine. A Go CLI ties them together, with a browser and a Web3 layer planned."
+  },
+  {
+   "slug": "global-rate-limiter",
+   "kind": "Rate limiter",
+   "color": "#38E1C6",
+   "title": "Global Rate Limiter",
+   "year": "2026",
+   "status": "Built",
+   "featured": true,
+   "summary": "A cluster-wide request quota that decides in nanoseconds, never overspends, and keeps serving when Redis goes down.",
+   "stack": [
+    "Go",
+    "Redis",
+    "Docker",
+    "ClickHouse"
+   ],
+   "links": {
+    "code": "https://github.com/Koded0214h/Global-Rate-Limiter-As-A-Service",
+    "live": ""
+   },
+   "image": "",
+   "caseStudy": {
+    "context": "Services running many replicas share one upstream API quota.",
+    "problem": "When each of N replicas enforces its own limit, the cluster can spend N times the upstream quota, causing 429s and overage bills.",
+    "architecture": "Three planes split by tempo: a hot path that is a single compare-and-swap on a local lease, an async control path that leases chunks of the global budget from a Redis ledger via an atomic Lua grant, and an async telemetry path batched to ClickHouse.",
+    "decisions": [
+     {
+      "title": "Zero overspend as an invariant",
+      "body": "Available budget plus every node's local lease never exceeds the limit, at every instant."
+     },
+     {
+      "title": "Fail bounded, not fail open",
+      "body": "If Redis is lost, each node serves only a static slice of the limit, so the cluster total still can't exceed it."
+     }
+    ],
+    "implementation": "Lease refills overlap the hot path on a low-watermark trigger, and the whole system ships as one docker compose up.",
+    "challenges": [],
+    "outcomes": "All milestones built."
+   },
+   "icon": "zap",
+   "description": "When every replica of a service enforces its own rate limit, the cluster spends many times the upstream quota. This makes the quota cluster-wide and exact: each check is one compare-and-swap on a local lease, nodes lease budget from a Redis ledger in the background, and if Redis goes down each node falls back to a fixed slice so the total still can't overspend."
+  },
+  {
+   "slug": "scafld",
+   "kind": "Developer tool",
+   "color": "#8F7CF7",
+   "title": "Scafld",
+   "year": "2025",
+   "status": "Live",
+   "featured": true,
+   "summary": "Design a database visually and get a production-ready Django or Express backend. I co-founded it, and it has 100+ users.",
+   "stack": [
+    "Python",
+    "Django",
+    "JavaScript",
+    "React",
+    "MCP"
+   ],
+   "links": {
+    "code": "https://github.com/SCAFLDHQ/scafld-frontend",
+    "live": "https://scafld.vercel.app"
+   },
+   "image": "/projects/scafld.jpg",
+   "caseStudy": {
+    "context": "Scafld is a startup I co-founded. AI made writing code instant but made scaling systems slower, because generated backends break under real load in ways nobody chose.",
+    "problem": "Developers and founders building with AI can't see where their systems will break until a production incident, a senior hire or due diligence finds it.",
+    "architecture": "A Django backend, a React frontend, a CLI and an MCP server so coding agents can use Scafld directly.",
+    "decisions": [],
+    "implementation": "",
+    "challenges": [],
+    "outcomes": "100+ users."
+   },
+   "icon": "layers",
+   "team": true,
+   "metric": "100+",
+   "description": "Draw your database, or describe it in words, and Scafld generates a production-ready Django or Express backend from it. An MCP server lets coding agents use it directly. I co-founded it, and it has 100+ users."
+  },
+  {
+   "slug": "pharmchain",
+   "kind": "Drug traceability",
+   "color": "#4FD18B",
+   "title": "PharmChain",
+   "year": "2026",
+   "status": "Hackathon winner",
+   "featured": true,
+   "team": true,
+   "summary": "Blockchain drug traceability against counterfeit medicines: every pack is registered, signed and checked when scanned. 1st place, Harvard Health Hackathon.",
+   "stack": [
+    "Hyperledger Fabric",
+    "Go",
+    "Node.js",
+    "Docker"
+   ],
+   "links": {
+    "code": "https://github.com/Koded0214h/pharm-chain-blockchain",
+    "live": ""
+   },
+   "image": "",
+   "caseStudy": {
+    "context": "Built at the Harvard HSIL Hackathon 2026, where I was the team's blockchain engineer.",
+    "problem": "Counterfeit drugs reach patients because nobody can verify where a pack came from.",
+    "architecture": "A Hyperledger Fabric network (one orderer, two peers, CouchDB) running a Go DrugRegistry chaincode, with a Node.js SDK the backend calls.",
+    "decisions": [],
+    "implementation": "Register, scan, recall and fake detection end to end, ECDSA P-256 signing and verification, a geo feed of scans for AI heat maps, and an alerts feed for a regulator dashboard.",
+    "challenges": [],
+    "outcomes": "1st place. The judges recommended it to directors of healthcare companies."
+   },
+   "icon": "shield",
+   "description": "Every drug pack is registered on a Hyperledger Fabric network with an ECDSA signature, so a scan can tell a real pack from a fake one. Pharmacists scan, manufacturers recall whole batches, and regulators get live alerts and a map of scans. I was the team's blockchain engineer. 1st place at the Harvard Health Hackathon."
+  },
+  {
+   "slug": "antlers",
+   "kind": "Real-time heatmap",
+   "color": "#FF8A3D",
+   "title": "Antlers",
+   "year": "2026",
+   "status": "Built",
+   "featured": true,
+   "summary": "A live driver-demand heatmap of Lagos that takes thousands of GPS pings a second without slowing the map.",
+   "stack": [
+    "Python",
+    "Django",
+    "Kafka",
+    "Redis",
+    "React"
+   ],
+   "links": {
+    "code": "https://github.com/Koded0214h/Antlers",
+    "live": ""
+   },
+   "image": "",
+   "caseStudy": {
+    "context": "A delivery app's home screen needs to show where orders are happening, live.",
+    "problem": "Saving every ping to a database and polling it collapses under thousands of pings per second.",
+    "architecture": "Django REST ingests pings into Kafka, consumers group coordinates by geohash into Redis counts, and Django Channels pushes changes to the map over WebSockets.",
+    "decisions": [],
+    "implementation": "Geohash bucketing cuts thousands of points to density counts per area before anything reaches the browser.",
+    "challenges": [],
+    "outcomes": "10 GitHub stars."
+   },
+   "icon": "pin"
+  },
+  {
+   "slug": "curly-train",
+   "kind": "Language model",
+   "color": "#B98CFF",
+   "title": "curly-train",
+   "year": "2026",
+   "status": "Built",
+   "featured": true,
+   "summary": "A transformer language model written and trained from scratch on anime dialogue, with a live 3D graph of the tokens it generates.",
+   "stack": [
+    "Python",
+    "FastAPI",
+    "JavaScript",
+    "Three.js"
+   ],
+   "links": {
+    "code": "https://github.com/Koded0214h/curly-train",
+    "live": ""
+   },
+   "image": "",
+   "caseStudy": {
+    "context": "A from-first-principles project: no pre-trained weights and no tokenizer libraries.",
+    "problem": "Understanding how a GPT works means building every part of one.",
+    "architecture": "A custom byte-pair-encoding tokenizer, a GPT-style transformer, a FastAPI backend that streams tokens over server-sent events, and a Three.js scene that places each token on a sphere.",
+    "decisions": [],
+    "implementation": "Trained on about 3,200 lines of Classroom of the Elite dialogue, with cosine learning-rate decay and pre-norm residual blocks.",
+    "challenges": [],
+    "outcomes": "6 GitHub stars."
+   },
+   "icon": "bot"
+  },
+  {
+   "slug": "dunesday",
+   "kind": "Browser game",
+   "color": "#F2B544",
+   "title": "Dunesday",
+   "year": "2026",
+   "status": "In progress",
+   "featured": true,
+   "summary": "A desert combat kart racer in the browser. Terrain, cars, drivers and sandworms are all generated in code, and your phone is the controller.",
+   "stack": [
+    "TypeScript",
+    "Three.js",
+    "Vite"
+   ],
+   "links": {
+    "code": "https://github.com/Koded0214h/dunesday",
+    "live": ""
+   },
+   "image": "",
+   "caseStudy": {
+    "context": "A racing game you play on a big screen while steering with your phone.",
+    "problem": "Phone controllers need low latency and a layout you can use without looking down.",
+    "architecture": "A Three.js game screen and a phone controller page joined by a 4-letter room code, served over HTTPS for gyro steering.",
+    "decisions": [],
+    "implementation": "Tilt, button or joystick steering, a thumb-wheel control layout, haptics when powers are ready, and installable full-screen apps.",
+    "challenges": [],
+    "outcomes": ""
+   },
+   "icon": "play"
+  },
+  {
+   "slug": "parallax",
+   "kind": "Fraud detection",
+   "color": "#5B8CFF",
+   "title": "Parallax",
+   "year": "2026",
+   "status": "Live",
+   "featured": false,
+   "summary": "Infers whether a digital payment matches the user's likely intent.",
+   "stack": [
+    "Go",
+    "React",
+    "TypeScript",
+    "SSE",
+    "GBDT",
+    "Markov Models",
+    "Render"
+   ],
+   "links": {
+    "code": "https://github.com/Koded0214h/parallax",
+    "live": "https://parallax-icsc.vercel.app"
+   },
+   "image": "/projects/parallax.jpg",
+   "caseStudy": {
+    "context": "Parallax was built for the ICSC 2026 Universities Hackathon financial-services track to identify account takeover and other suspicious payment behaviour.",
+    "problem": "Traditional fraud systems reduce ambiguous transactions to a fraud score, even when a valid payment may be accidental or socially engineered.",
+    "architecture": "An HTTP and SSE gateway validates events, worker pools extract features and session sequences, an intent engine combines GBDT and Markov evidence, and policy and explanation layers produce actions and explanations.",
+    "decisions": [
+     {
+      "title": "Intent distributions instead of binary labels",
+      "body": "The engine reports competing explanations and uncertainty, allowing verification instead of automatic blocking when evidence is weak."
+     },
+     {
+      "title": "Deterministic inference outside the AI path",
+      "body": "Payment decisions use engineered inference and policy, while AI only synthesizes structured evidence asynchronously."
+     },
+     {
+      "title": "Offline write-ahead logging",
+      "body": "A WAL buffers events when the network or database is unavailable and replays them after reconnection."
+     }
+    ],
+    "implementation": "Behaviour baselines, 21-dimensional feature extraction, intent probes, policy actions, factual explanations, SSE streaming, scenario runners, benchmarks, and a Python SDK.",
+    "challenges": [],
+    "outcomes": "The README reports 100% accuracy, 100% account-takeover catch rate, 100% social-engineering catch rate, and 0% legitimate false positives across 350 audited sessions."
+   },
+   "icon": "shield"
+  },
+  {
+   "slug": "bufferq",
+   "kind": "Message queue",
+   "color": "#2BB5C9",
+   "title": "BufferQ",
+   "year": "2026",
+   "status": "In progress",
+   "featured": false,
+   "summary": "Buffers short-lived real-time messages without an external broker.",
+   "stack": [
+    "Go",
+    "gRPC",
+    "REST",
+    "YAML",
+    "React",
+    "Vite"
+   ],
+   "links": {
+    "code": "https://github.com/Koded0214h/BufferQ",
+    "live": ""
+   },
+   "image": "",
+   "caseStudy": {
+    "context": "BufferQ is a lightweight in-memory broker for temporary queues that do not require persistence or Kafka-scale infrastructure.",
+    "problem": "Telemetry, notifications, logs, and game events often need temporary buffering but do not justify Kafka or RabbitMQ.",
+    "architecture": "A REST and gRPC server shares a queue manager that routes requests to named ring buffers with configurable capacities and overflow policies.",
+    "decisions": [
+     {
+      "title": "Ring buffer storage",
+      "body": "Fixed-capacity head and tail indices provide constant-time enqueue and dequeue operations, with bounded memory instead of unbounded data."
+     },
+     {
+      "title": "Configurable overflow policies",
+      "body": "Reject, drop-oldest, drop-newest, and blocking policies let each queue choose its failure behaviour."
+     }
+    ],
+    "implementation": "REST and gRPC APIs, named queues, metrics counters, YAML configuration, a bounded blocking publish timeout, benchmarks, and a React observability dashboard.",
+    "challenges": [],
+    "outcomes": "README benchmark reports roughly 33 million raw ring-buffer operations per second and 6.3 million managed queue operations per second."
+   },
+   "icon": "queue"
+  },
+  {
+   "slug": "http-k0-browser",
+   "kind": "Network protocol",
+   "color": "#A970FF",
+   "title": "HTTP/K.0",
+   "year": "2025",
+   "status": "In progress",
+   "featured": false,
+   "summary": "Runs a low-latency HTTP-like protocol over UDP for games and streaming.",
+   "stack": [
+    "Rust",
+    "Tokio",
+    "rustls",
+    "ChaCha20-Poly1305",
+    "HPACK"
+   ],
+   "links": {
+    "code": "https://github.com/Koded0214h/HTTP-K.0-Browser",
+    "live": ""
+   },
+   "image": "",
+   "caseStudy": {
+    "context": "HTTP/K.0 explores a custom transport protocol inspired by QUIC for browser-scale gaming and real-time streaming.",
+    "problem": "TCP head-of-line blocking and loss-based congestion control can add latency to independent real-time streams.",
+    "architecture": "A Rust UDP transport passes framed application data through connection state, packet coding, stream flow control, congestion control, encryption, ACK tracking, and optional FEC recovery.",
+    "decisions": [
+     {
+      "title": "Independent reliability per stream",
+      "body": "Streams can use ordered reliability or unordered partial delivery, trading strict correctness for lower latency where appropriate."
+     },
+     {
+      "title": "BBR-lite instead of loss-only control",
+      "body": "Bandwidth and RTT estimates pace traffic, avoiding CUBIC-style throughput drops on every packet loss."
+     },
+     {
+      "title": "XOR forward error correction",
+      "body": "One lost packet in a four-data-packet group can be reconstructed without a retransmission round trip."
+     }
+    ],
+    "implementation": "22-byte packet headers, TLS 1.3, per-packet ChaCha20-Poly1305, HPACK compression, 0-RTT tickets, RTT estimation, ACK and NAK tracking, and BBR congestion phases.",
+    "challenges": [],
+    "outcomes": "9 GitHub stars."
+   },
+   "icon": "zap"
+  },
+  {
+   "slug": "beacon",
+   "kind": "Event pipeline",
+   "color": "#2BB59A",
+   "title": "Beacon",
+   "year": "2026",
+   "status": "In progress",
+   "featured": false,
+   "summary": "Orders and streams state events from large autonomous-agent swarms.",
+   "stack": [
+    "Python",
+    "FastAPI",
+    "React",
+    "Vite",
+    "Redpanda",
+    "SQLite",
+    "Prometheus"
+   ],
+   "links": {
+    "code": "https://github.com/Koded0214h/Beacon",
+    "live": ""
+   },
+   "image": "",
+   "caseStudy": {
+    "context": "Beacon is designed as the telemetry and event pipeline for autonomous AI agent operating systems.",
+    "problem": "Large agent swarms emit concurrent, out-of-order state events that can overwhelm databases and hide live system state.",
+    "architecture": "HTTP gateways publish events to keyed Kafka partitions, a live broadcaster pushes through WebSockets, an archiver batches SQLite writes, and Watchtower exposes health and Prometheus metrics.",
+    "decisions": [
+     {
+      "title": "Agent ID partition keys",
+      "body": "Kafka ordering is preserved per agent at the cost of uneven partition load."
+     },
+     {
+      "title": "Separate live and archival consumers",
+      "body": "The broadcaster serves live dashboard data while the archiver batches database writes, reducing database pressure."
+     }
+    ],
+    "implementation": "Round-robin load balancing, runtime gateway registration, Kafka ingestion, WebSocket delivery, batched SQLite commits, service health polling, metrics, and event simulation.",
+    "challenges": [],
+    "outcomes": "6 GitHub stars."
+   },
+   "icon": "radio"
+  },
+  {
+   "slug": "agentic-enterprise",
+   "kind": "Agent platform",
+   "color": "#A855F7",
+   "title": "AOS",
+   "year": "2026",
+   "status": "Live",
+   "featured": false,
+   "summary": "Govern, orchestrate, meter, and observe enterprise AI agents.",
+   "stack": [
+    "TypeScript",
+    "Python",
+    "Django",
+    "LangGraph",
+    "React",
+    "ChromaDB",
+    "Prometheus"
+   ],
+   "links": {
+    "code": "https://github.com/Koded0214h/Agentic-Enterprise",
+    "live": "https://agentic-enterprise-smoky.vercel.app"
+   },
+   "image": "/projects/agentic-enterprise.jpg",
+   "caseStudy": {
+    "context": "AOS provides infrastructure above AI agent frameworks such as LangGraph, CrewAI, and an accompanying Agent Swarm.",
+    "problem": "Organizations need identities, policy checks, metering, tracing, and recovery controls when autonomous agents run production workflows.",
+    "architecture": "A Django control plane serves registry, policy, intelligence, billing, knowledge, and swarm bridge modules, while a separate Agent Swarm CLI executes 245 specialized agents through a five-phase workflow.",
+    "decisions": [
+     {
+      "title": "Centralized policy and identity",
+      "body": "Agent dispatch passes through registry, IAM, and declarative policy checks, which improves control but adds latency and deployment complexity."
+     },
+     {
+      "title": "Separate execution and control planes",
+      "body": "AOS governs agents while Agent Swarm performs work, allowing frameworks and model providers to remain interchangeable."
+     }
+    ],
+    "implementation": "JWT and RBAC, declarative policies, LangGraph orchestration, RAG, audit logs, Prometheus metrics, billing, CLI orchestration, and automated recovery strategies.",
+    "challenges": [],
+    "outcomes": "The README lists 245 agents, 20 categories, 50-plus API endpoints, and six supported LLM providers."
+   },
+   "icon": "bot"
+  },
+  {
+   "slug": "campusnav",
+   "kind": "Campus maps",
+   "color": "#2F7BFF",
+   "title": "CampusNav",
+   "year": "2026",
+   "status": "Live",
+   "featured": false,
+   "summary": "Helps students locate buildings and places within a university campus.",
+   "stack": [
+    "JavaScript",
+    "React",
+    "Vite",
+    "Django",
+    "Django REST Framework",
+    "Google Maps"
+   ],
+   "links": {
+    "code": "https://github.com/Koded0214h/CampusNav",
+    "live": "https://campus-nav-topaz.vercel.app"
+   },
+   "image": "/projects/campusnav.jpg",
+   "caseStudy": {
+    "context": "CampusNav adds campus-specific context to standard map navigation.",
+    "problem": "Students, freshers, and visitors may not recognize official map names or find relevant campus locations without local knowledge.",
+    "architecture": "A Django REST backend supplies campus location data through an API consumed by a React and Vite frontend that integrates Google Maps.",
+    "decisions": [
+     {
+      "title": "Google Maps with campus metadata",
+      "body": "CampusNav uses Google Maps for reliable geographic rendering while adding local names and community context."
+     }
+    ],
+    "implementation": "React map interface, Google Maps API integration, Django REST endpoints, authentication support, and community location context.",
+    "challenges": [],
+    "outcomes": "1 GitHub star."
+   },
+   "icon": "pin"
+  },
+  {
+   "slug": "field-notes",
+   "kind": "macOS app",
+   "color": "#F2C94C",
+   "title": "Field Notes",
+   "year": "2026",
+   "status": "In progress",
+   "featured": false,
+   "summary": "Keeps Markdown notes in a compact menu-bar window on macOS.",
+   "stack": [
+    "Swift",
+    "SwiftUI",
+    "AppKit",
+    "HTML",
+    "JavaScript"
+   ],
+   "links": {
+    "code": "https://github.com/Koded0214h/mac-notes",
+    "live": ""
+   },
+   "image": "",
+   "caseStudy": {
+    "context": "Field Notes is an offline-first notes popover inspired by a focused macOS status-bar workflow.",
+    "problem": "Users need quick access to multiple Markdown notes without leaving or reopening a full notes application.",
+    "architecture": "A browser prototype stores notes in localStorage, while a native AppKit and SwiftUI implementation provides the menu-bar popover and macOS application bundle.",
+    "decisions": [
+     {
+      "title": "Browser prototype alongside native app",
+      "body": "The HTML prototype enables rapid interaction testing while the Swift implementation provides native menu-bar integration."
+     },
+     {
+      "title": "Debounced autosave",
+      "body": "Frequent edits are saved after a short delay, trading immediate persistence for fewer write operations."
+     }
+    ],
+    "implementation": "Multiple notes, pinning, search, Markdown preview, exports and imports, keyboard shortcuts, local persistence, and an installed macOS app bundle.",
+    "challenges": [],
+    "outcomes": "2 GitHub stars."
+   },
+   "icon": "note"
+  },
+  {
+   "slug": "clippit",
+   "kind": "Creator platform",
+   "color": "#B6F03C",
+   "title": "Clippit",
+   "year": "2026",
+   "status": "Live",
+   "featured": false,
+   "team": "Team of 5. I built most of the backend modules and their tests, plus parts of the web app.",
+   "summary": "Creators post funded brand campaigns on their own pages and get paid in naira per verified view.",
+   "stack": [
+    "Python",
+    "Next.js",
+    "React",
+    "TypeScript",
+    "PostgreSQL",
+    "Alembic"
+   ],
+   "links": {
+    "code": "",
+    "live": "https://clippit.click"
+   },
+   "image": "/projects/clippit.jpg",
+   "caseStudy": {
+    "context": "Clippit is a creator campaign product for the Nigerian market.",
+    "problem": "Brands want measurable attention from creators; creators want to earn without needing a big following or a manager.",
+    "architecture": "A Next.js 16 and React 19 frontend over a Python backend organised into modules, with Alembic migrations and isolated services for social-platform integrations.",
+    "decisions": [],
+    "implementation": "Funded briefs, clip submission, view verification, earnings that clear before withdrawal, and campaign budget tracking for organisations.",
+    "challenges": [],
+    "outcomes": ""
+   },
+   "icon": "play"
+  },
+  {
+   "slug": "somba",
+   "kind": "Billing infra",
+   "color": "#3DDC97",
+   "title": "Somba",
+   "year": "2026",
+   "status": "Live",
+   "featured": false,
+   "team": "Team of 3. I worked across the billing API, the background workers, the database layer and the dashboard.",
+   "summary": "Recurring billing and failed-payment recovery for businesses on Nomba's payment rails.",
+   "stack": [
+    "Python",
+    "TypeScript",
+    "PostgreSQL",
+    "Docker",
+    "Workers"
+   ],
+   "links": {
+    "code": "https://github.com/adamlawal/Somba",
+    "live": "https://somba-docs.vercel.app"
+   },
+   "image": "/projects/somba.jpg",
+   "caseStudy": {
+    "context": "Somba is Stripe Billing for Nomba, with recovery logic designed for how payments fail in Nigeria.",
+    "problem": "Recurring billing is easy to describe and hard to run: payments fail for different reasons, and each needs a different recovery path without ever double-charging.",
+    "architecture": "An API for subscriptions, invoices and customers, background workers for retries, proration and reconciliation, and a merchant dashboard.",
+    "decisions": [],
+    "implementation": "Subscriptions, smart retries, proration, dunning, customer self-service, idempotent charges and reconciliation, with unit and integration tests.",
+    "challenges": [],
+    "outcomes": ""
+   },
+   "icon": "repeat"
+  },
+  {
+   "slug": "avera",
+   "kind": "Incident command",
+   "color": "#F27A9B",
+   "title": "Avera",
+   "year": "2026",
+   "status": "Live",
+   "featured": false,
+   "team": "Team of 4. I built most of the backend.",
+   "summary": "An AI-assisted incident command centre that helps banks find, explain and recover from failed transfers.",
+   "stack": [
+    "Python",
+    "JavaScript",
+    "HTML",
+    "CSS"
+   ],
+   "links": {
+    "code": "",
+    "live": "https://avera-lilac.vercel.app"
+   },
+   "image": "/projects/avera.jpg",
+   "caseStudy": {
+    "context": "Avera turns scattered operational signals and customer reports into one evidence-backed incident.",
+    "problem": "When transfers fail at a digital bank, the signals are split across systems and support channels, and nobody can say quickly what broke or who is affected.",
+    "architecture": "Signal ingestion and an event backbone, incident intelligence that tests competing explanations in a digital twin, customer-impact mapping, and recovery actions held for human approval.",
+    "decisions": [],
+    "implementation": "",
+    "challenges": [],
+    "outcomes": "The MVP models one bank and one high-value transfer incident end to end on simulated data."
+   },
+   "icon": "siren"
+  },
+  {
+   "slug": "optic-gov",
+   "kind": "Civic tech",
+   "color": "#FFB547",
+   "title": "Optic-Gov",
+   "year": "2025",
+   "status": "Live",
+   "featured": false,
+   "team": "Team of 3. I worked on the contract packages, the backend and the frontend.",
+   "summary": "Releases infrastructure funding milestone by milestone, with AI checking the work before money moves.",
+   "stack": [
+    "Python",
+    "React",
+    "TypeScript",
+    "Solidity",
+    "Mantle"
+   ],
+   "links": {
+    "code": "",
+    "live": "https://optic-gov.vercel.app"
+   },
+   "image": "/projects/optic-gov.jpg",
+   "caseStudy": {
+    "context": "",
+    "problem": "Public infrastructure projects in Nigeria get funded with little visibility into progress, and contractors and government dispute whether milestones were met.",
+    "architecture": "A Python backend, a React frontend and smart contracts on Mantle that hold funds and release them when AI verification confirms a milestone.",
+    "decisions": [],
+    "implementation": "",
+    "challenges": [],
+    "outcomes": ""
+   },
+   "icon": "landmark"
+  },
+  {
+   "slug": "recivo",
+   "kind": "Hiring",
+   "color": "#2E8B57",
+   "title": "Recivo",
+   "year": "2026",
+   "status": "Live",
+   "featured": false,
+   "team": "Team of 3, built for GTCO Squad Hackathon 3.0. I worked on the FastAPI backend and the frontend.",
+   "summary": "Informal workers prove their skills in a voice-based AI interview and get paid through escrow.",
+   "stack": [
+    "Python",
+    "FastAPI",
+    "TypeScript",
+    "Redis",
+    "Claude"
+   ],
+   "links": {
+    "code": "https://github.com/qcoderx/recivo",
+    "live": "https://recivo.vercel.app"
+   },
+   "image": "/projects/recivo.jpg",
+   "caseStudy": {
+    "context": "",
+    "problem": "Skilled informal workers like phone repairers, tailors and mechanics have no credential that proves what they can do, and employers pay on trust.",
+    "architecture": "A FastAPI and SQLModel API with REST and WebSocket endpoints, Claude and text-to-speech for the interview, an async scoring worker, Redis pub-sub, and Squad virtual accounts for escrow.",
+    "decisions": [],
+    "implementation": "",
+    "challenges": [],
+    "outcomes": ""
+   },
+   "icon": "badge"
+  }
+ ],
+ "work": [
+  {
+   "slug": "cavista-uploads",
+   "title": "Faster uploads for home health platforms",
+   "org": "Cavista Technologies",
+   "year": "2026",
+   "role": "Software engineer intern",
+   "summary": "Engineering on Axxess home health platforms.",
+   "contributions": [
+    "Client-side compression, resumable uploads and queue-based background processing, so uploads finish faster and resume where they stopped.",
+    "An internal intern-tracking system that gives managers one view of every intern's projects.",
+    "Unit, integration, end-to-end and load tests across three platforms before release."
+   ],
+   "stack": [
+    "C#",
+    "ASP.NET Core"
+   ]
+  },
+  {
+   "slug": "fmn-payments",
+   "title": "Payments and settlement for Flour Mills of Nigeria",
+   "org": "GTCO Squad",
+   "year": "2026",
+   "role": "Backend engineer intern",
+   "summary": "A service that lets FMN business entities and other merchants publish products, take payments, manage customers and settle funds across beneficiary accounts.",
+   "contributions": [
+    "Built across onboarding, customer mapping, payments, settlement, reporting and webhook flows for the FMN pilot.",
+    "Worked in a layered, domain-modular TypeScript codebase deployed on AWS Lambda, with SQS, SNS and S3 event handlers.",
+    "Kept Redis as a cache only, so payments stay correct when it's unavailable."
+   ],
+   "stack": [
+    "TypeScript",
+    "Express",
+    "PostgreSQL",
+    "Redis",
+    "AWS Lambda",
+    "SQS"
+   ]
+  },
+  {
+   "slug": "fraudmonit",
+   "title": "FraudMonit: real-time transaction anomaly detection",
+   "org": "Skurel",
+   "year": "2025–26",
+   "role": "Backend engineer",
+   "summary": "A fraud signal engine for partner banks, processing more than a million signals a month.",
+   "contributions": [
+    "Built the real-time pipeline that scores transactions as they arrive and raises alerts.",
+    "AI-assisted scoring and rule tuning cut false positives by about 15%.",
+    "Event pipeline on Kafka for transaction monitoring and alerting."
+   ],
+   "stack": [
+    "Python",
+    "Django",
+    "Kafka",
+    "PostgreSQL",
+    "Redis"
+   ]
+  },
+  {
+   "slug": "voicepass",
+   "title": "VoicePass: white-label OTP by voice and SMS",
+   "org": "Skurel",
+   "year": "2025–26",
+   "role": "Backend engineer",
+   "summary": "Multi-tenant OTP infrastructure that banks brand as their own, handling about 1,000 verifications a day at 99.9% uptime.",
+   "contributions": [
+    "Cut delivery time by caching partner settings in Redis and pre-generating codes and voice content.",
+    "Stopped brute-force guessing with per-minute rate limits.",
+    "PostgreSQL replicas with automatic failover, monitored in Grafana."
+   ],
+   "stack": [
+    "Python",
+    "FastAPI",
+    "PostgreSQL",
+    "Redis",
+    "Docker"
+   ]
+  },
+  {
+   "slug": "striche-agents",
+   "title": "Multi-agent planning engine",
+   "org": "Striche.AI",
+   "year": "2025",
+   "role": "Backend and AI engineer",
+   "summary": "The backend of an SDA planning engine where agents plan and carry out tasks together.",
+   "contributions": [
+    "Multi-agent workflows for dynamic task planning, context propagation and execution on LangGraph and DeepAgents.",
+    "Better graph orchestration raised response accuracy by about 40%.",
+    "Async tasks and caching cut agent cycle latency by about 25%."
+   ],
+   "stack": [
+    "Python",
+    "Django",
+    "LangGraph",
+    "Redis"
+   ]
+  },
+  {
+   "slug": "plugd-payments",
+   "title": "Marketplace payments on Stripe Connect",
+   "org": "PLUG'D",
+   "year": "2026",
+   "role": "Software engineer, contract",
+   "summary": "The payments layer for a UK e-commerce services marketplace.",
+   "contributions": [
+    "Seller onboarding, payment intents and payouts on Stripe Connect.",
+    "Webhook-driven order states with idempotent handling of retries and duplicate events.",
+    "Real-time buyer-seller messaging over WebSockets."
+   ],
+   "stack": [
+    "Python",
+    "Stripe Connect",
+    "WebSockets",
+    "TypeScript"
+   ]
+  }
+ ],
+ "experience": [
+  {
+   "org": "Cavista Technologies",
+   "role": "Software Engineer Intern",
+   "type": "Internship",
+   "start": "2026-09",
+   "end": "2026-12",
+   "location": "",
+   "summary": "Engineering on Axxess home health platforms.",
+   "highlights": [
+    "Sped up file uploads with client-side compression, resumable uploads and queue-based background processing in C# and ASP.NET Core, so uploads finish faster and resume where they stopped.",
+    "Built an internal intern-tracking system that gives managers one view of every intern's projects and progress.",
+    "Tested three home health platforms with unit, integration, end-to-end and load tests before release."
+   ],
+   "tech": [
+    "C#",
+    "ASP.NET Core"
+   ],
+   "url": "https://cavistatech.com",
+   "photo": "/experience/cavista.jpg",
+   "photoAlt": "Koded with a Cavista lanyard, arms folded, in front of the Cavista sign at reception"
+  },
+  {
+   "org": "GTCO Squad",
+   "role": "Backend Engineer Intern",
+   "type": "Internship",
+   "start": "2026-08",
+   "end": "2026-10",
+   "location": "Lagos",
+   "summary": "Backend for the Flour Mills of Nigeria payment and settlement platform, built on Squad.",
+   "highlights": [
+    "Worked on the service that lets FMN business entities and other merchants publish products, accept payments, manage customers and settle funds across configured beneficiary accounts.",
+    "Built across onboarding, customer mapping, payments, settlement, reporting and webhook flows for the FMN pilot, in a layered, domain-modular TypeScript codebase.",
+    "Ran on AWS Lambda with SQS, SNS and S3 event handlers, PostgreSQL through Sequelize migrations, and Redis as a cache that correctness never depends on."
+   ],
+   "tech": [
+    "TypeScript",
+    "Node.js",
+    "Express",
+    "PostgreSQL",
+    "Redis",
+    "AWS Lambda",
+    "SQS"
+   ],
+   "url": "https://squadco.com",
+   "photo": "/experience/squad.jpg",
+   "photoAlt": "Koded in a navy jumper working on a laptop at the Squad office"
+  },
+  {
+   "org": "Skurel",
+   "role": "Backend Engineer",
+   "type": "Full-time",
+   "start": "2025-10",
+   "end": "2026-08",
+   "location": "Remote",
+   "summary": "Fintech and AI risk systems for partner banks. I built VoicePass, a white-label platform that delivers one-time passwords by voice call, and FraudMonit, a real-time fraud engine that checks over a million transaction signals a month.",
+   "highlights": [
+    "Built VoicePass, a multi-tenant, white-label OTP platform that delivers one-time passwords by voice call, about 1K verifications a day.",
+    "Built FraudMonit, a real-time transaction anomaly engine processing 1M+ signals a month; its AI scoring cut false positives about 15%.",
+    "Cut OTP delivery time by caching partner settings in Redis and pre-generating codes and voice content, and stopped brute-force guessing with per-minute rate limits.",
+    "Kept authentication reliable with PostgreSQL replicas, automatic failover and Grafana monitoring."
+   ],
+   "tech": [
+    "Python",
+    "Django",
+    "FastAPI",
+    "PostgreSQL",
+    "Redis",
+    "Docker"
+   ],
+   "url": "https://skurel.com"
+  },
+  {
+   "org": "PLUG'D",
+   "role": "Software Engineer",
+   "type": "Contract",
+   "start": "2026-02",
+   "end": "2026-04",
+   "location": "Remote",
+   "summary": "A UK e-commerce services marketplace. I built the payments layer on Stripe Connect, covering seller onboarding, payouts and order states driven by webhooks, plus real-time chat between buyers and sellers over WebSockets.",
+   "highlights": [
+    "Built the payments layer on Stripe Connect: seller onboarding, payment intents and payouts, with webhook-driven order states and idempotent handling of retries and duplicate events.",
+    "Added real-time buyer–seller messaging over WebSockets with sub-second delivery."
+   ],
+   "tech": [
+    "Python",
+    "Stripe Connect",
+    "WebSockets",
+    "TypeScript"
+   ],
+   "url": ""
+  }
+ ],
+ "skills": [
+  {
+   "category": "Languages",
+   "items": [
+    {
+     "name": "Python",
+     "usedIn": [
+      "fraudmonit",
+      "voicepass",
+      "striche-agents"
+     ]
+    },
+    {
+     "name": "Go",
+     "usedIn": [
+      "ship"
+     ]
+    },
+    {
+     "name": "TypeScript",
+     "usedIn": [
+      "fmn-payments",
+      "beacon"
+     ]
+    },
+    {
+     "name": "Rust",
+     "usedIn": [
+      "bufferq",
+      "http-k0-browser"
+     ]
+    },
+    {
+     "name": "C#",
+     "usedIn": [
+      "cavista-uploads"
+     ]
+    },
+    {
+     "name": "Solidity",
+     "usedIn": []
+    }
+   ]
+  },
+  {
+   "category": "Backend",
+   "items": [
+    {
+     "name": "Django and FastAPI",
+     "usedIn": [
+      "fraudmonit",
+      "voicepass"
+     ]
+    },
+    {
+     "name": "Node.js and Express",
+     "usedIn": [
+      "fmn-payments"
+     ]
+    },
+    {
+     "name": "REST and gRPC APIs",
+     "usedIn": [
+      "ship"
+     ]
+    },
+    {
+     "name": "WebSockets",
+     "usedIn": [
+      "plugd-payments",
+      "beacon"
+     ]
+    },
+    {
+     "name": "Payments: Stripe, Squad, Paystack",
+     "usedIn": [
+      "plugd-payments",
+      "fmn-payments",
+      "recivo"
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Distributed systems",
+   "items": [
+    {
+     "name": "Message queues and Kafka",
+     "usedIn": [
+      "fraudmonit",
+      "bufferq"
+     ]
+    },
+    {
+     "name": "Event-driven architecture",
+     "usedIn": [
+      "fmn-payments",
+      "beacon"
+     ]
+    },
+    {
+     "name": "Idempotency and retries",
+     "usedIn": [
+      "plugd-payments"
+     ]
+    },
+    {
+     "name": "Write-ahead logging",
+     "usedIn": [
+      "bufferq"
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Data",
+   "items": [
+    {
+     "name": "PostgreSQL",
+     "usedIn": [
+      "fraudmonit",
+      "voicepass",
+      "fmn-payments"
+     ]
+    },
+    {
+     "name": "Redis",
+     "usedIn": [
+      "voicepass",
+      "fmn-payments"
+     ]
+    },
+    {
+     "name": "MongoDB",
+     "usedIn": []
+    }
+   ]
+  },
+  {
+   "category": "Infrastructure",
+   "items": [
+    {
+     "name": "Docker",
+     "usedIn": [
+      "ship",
+      "voicepass"
+     ]
+    },
+    {
+     "name": "AWS Lambda, SQS, SNS",
+     "usedIn": [
+      "fmn-payments"
+     ]
+    },
+    {
+     "name": "Google Cloud",
+     "usedIn": []
+    },
+    {
+     "name": "Nginx",
+     "usedIn": [
+      "ship"
+     ]
+    },
+    {
+     "name": "GitHub Actions",
+     "usedIn": []
+    }
+   ]
+  },
+  {
+   "category": "AI",
+   "items": [
+    {
+     "name": "LangGraph and agents",
+     "usedIn": [
+      "striche-agents",
+      "agentic-enterprise"
+     ]
+    },
+    {
+     "name": "RAG pipelines",
+     "usedIn": [
+      "striche-agents"
+     ]
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "slug": "collision-resistant-naming",
+   "title": "Designing a collision-resistant deployment naming service",
+   "date": "2026-07-19",
+   "category": "Systems",
+   "summary": "Generating short, readable deployment names that don't collide, and the probability behind it.",
+   "url": "https://dev.to/coder0214h/designing-a-collision-resistant-deployment-naming-service-2fne",
+   "featured": true
+  },
+  {
+   "slug": "ai-in-computing",
+   "title": "AI in computing",
+   "date": "2026-07-17",
+   "category": "Essays",
+   "summary": "Maybe we were never paying for intelligence, only renting it.",
+   "url": "https://dev.to/coder0214h/ai-in-computing-2ae"
+  },
+  {
+   "slug": "how-does-the-internet-pay",
+   "title": "How does the internet pay?",
+   "date": "2026-07-11",
+   "category": "Payments",
+   "summary": "The internet got very good at moving information. It's still surprisingly bad at moving money.",
+   "url": "https://dev.to/coder0214h/how-does-the-internet-pay-n6e",
+   "featured": true
+  },
+  {
+   "slug": "beacon",
+   "title": "I built Beacon: an open-source nervous system for AI agents",
+   "date": "2026-07-05",
+   "category": "Systems",
+   "summary": "Ordering events from thousands of concurrent AI agents, and why it needed its own pipeline.",
+   "url": "https://dev.to/coder0214h/i-built-beacon-an-open-source-nervous-system-for-ai-agents-1847"
+  },
+  {
+   "slug": "antlers",
+   "title": "How building Antlers changed the way I think about software",
+   "date": "2026-07-05",
+   "category": "Systems",
+   "summary": "Moving from request-response apps to a real-time stream of thousands of GPS pings a second.",
+   "url": "https://dev.to/coder0214h/how-building-antlers-changed-the-way-i-think-about-software-23dh"
+  },
+  {
+   "slug": "bare-minimum-limiter-2",
+   "title": "Removing the bare minimum limiter, part 2",
+   "date": "2026-04-13",
+   "category": "Journal",
+   "summary": "A week of exams, a hackathon I almost didn't attend, and somehow a win.",
+   "url": "https://dev.to/coder0214h/removing-the-bare-minimum-limiter-part-2-4ah"
+  },
+  {
+   "slug": "my-last-few-months",
+   "title": "My last few months",
+   "date": "2026-04-04",
+   "category": "Journal",
+   "summary": "Nobody told me doing everything at once would feel like this.",
+   "url": "https://dev.to/coder0214h/my-last-few-months-306p"
+  }
+ ],
+ "playground": [
+  {
+   "slug": "fog-of-war",
+   "title": "Fog of War",
+   "kind": "Game",
+   "year": "2025",
+   "summary": "A session-based extraction royale on Solana: a Go game server tracks 100+ players' positions and fog-of-war state, with prize pools held by smart contracts.",
+   "url": "https://fog-of-war-ten.vercel.app",
+   "embed": ""
+  },
+  {
+   "slug": "antlers",
+   "title": "Antlers",
+   "kind": "Real-time",
+   "year": "2025",
+   "summary": "A live driver heatmap for a delivery app: Kafka takes in thousands of GPS pings a second, Redis aggregates them by geohash, and WebSockets stream the map.",
+   "url": "https://github.com/Koded0214h/Antlers",
+   "embed": ""
+  },
+  {
+   "slug": "settle",
+   "title": "Settle",
+   "kind": "Web3",
+   "year": "2025",
+   "summary": "Gasless invoicing for African freelancers: account abstraction and a paymaster mean nobody needs ETH to get paid.",
+   "url": "https://github.com/Koded0214h/Settle",
+   "embed": ""
+  },
+  {
+   "slug": "koded-cli",
+   "title": "koded CLI",
+   "kind": "Developer tool",
+   "year": "2026",
+   "summary": "A cross-platform installer engine with resumable, reliable downloads.",
+   "url": "https://koded-cli.vercel.app",
+   "embed": ""
+  },
+  {
+   "slug": "oss-circle",
+   "title": "OSS Circle",
+   "kind": "Developer tool",
+   "year": "2026",
+   "summary": "A directory that matches open-source projects with developers who want to contribute to them.",
+   "url": "https://oss-circle.kodedlabs.com",
+   "embed": ""
+  }
+ ],
+ "archive": {
+  "books": [
+   {
+    "title": "Reverend Insanity",
+    "by": "Gu Zhen Ren",
+    "status": "Reading",
+    "rating": 5,
+    "note": "",
+    "passage": ""
+   },
+   {
+    "title": "The Collapse of Complex Societies",
+    "by": "Joseph Tainter",
+    "status": "Reading",
+    "rating": 0,
+    "note": "",
+    "passage": ""
+   },
+   {
+    "title": "Introduction to the Theory of Computation",
+    "by": "Michael Sipser",
+    "status": "Finished",
+    "rating": 4,
+    "note": "",
+    "passage": ""
+   }
+  ],
+  "screen": [
+   {
+    "title": "Tokyo Ghoul",
+    "kind": "Series",
+    "year": "2014",
+    "rating": 4,
+    "note": ""
+   },
+   {
+    "title": "Stranger Things",
+    "kind": "Series",
+    "year": "2016",
+    "rating": 4,
+    "note": ""
+   },
+   {
+    "title": "Dune",
+    "kind": "Film",
+    "year": "2021",
+    "rating": 5,
+    "note": ""
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "kind": "Film",
+    "year": "2026",
+    "rating": 3,
+    "note": ""
+   }
+  ],
+  "interests": [
+   {
+    "title": "Psychology",
+    "note": "Why people do what they do, and why they say they did it."
+   },
+   {
+    "title": "Influence",
+    "note": "Persuasion, manipulation and how to recognise both."
+   },
+   {
+    "title": "Philosophy",
+    "note": "Mostly ethics and epistemology."
+   },
+   {
+    "title": "Basketball",
+    "note": "Spacing, timing and reading the floor."
+   },
+   {
+    "title": "History",
+    "note": "How complex systems rise and fail."
+   }
+  ]
+ },
+ "speaking": [
+  {
+   "title": "Build your first database-backed web app",
+   "kind": "Talk",
+   "event": "GDG on Campus UNILAG",
+   "location": "University of Lagos",
+   "summary": "A hands-on session on Google AI Studio and Cloud SQL. Most AI-built apps forget everything on refresh because there's nowhere to keep the data. In 35 minutes the room built a running-club app with Google Sign-In, runs, routes, RSVPs and comments on a real PostgreSQL database, published it to Cloud Run, then swapped live links and joined each other's runs.",
+   "photo": "/speaking/gdg-unilag.jpg",
+   "photoAlt": "Koded presenting the slide 'Pretty is not enough' at GDG on Campus UNILAG",
+   "link": "https://docs.google.com/presentation/d/14jdp6MEYnUC0lrVawGp6iHHERGVoCNdO/edit?usp=sharing",
+   "linkLabel": "See the slides",
+   "featured": true
+  },
+  {
+   "title": "Build with Paystack",
+   "kind": "Workshop",
+   "event": "Engineering Career Expo (ECX)",
+   "date": "2025-12-01",
+   "location": "Lagos",
+   "summary": "Ran Paystack integration workshops for more than 70 developers and helped them ship working payment flows in their own projects.",
+   "link": ""
+  },
+  {
+   "title": "Data structures, algorithms and backend",
+   "kind": "Teaching",
+   "event": "StackD and UNILAG ECX",
+   "date": "2026-01-01",
+   "location": "Lagos",
+   "summary": "Taught data structures, algorithms and backend engineering to more than 50 computer science students.",
+   "link": ""
+  },
+  {
+   "title": "Backend with FastAPI",
+   "kind": "Teaching",
+   "event": "AWAKE 7.0, UNILAG",
+   "date": "2025-09-01",
+   "location": "Lagos",
+   "summary": "Live coding sessions on backend fundamentals, API integration and auth, then mentoring 20+ students through deploying a payment-integrated app.",
+   "link": ""
+  },
+  {
+   "title": "Node.js and system design",
+   "kind": "Teaching",
+   "event": "ECX 6.0",
+   "date": "2025-10-01",
+   "location": "Lagos",
+   "summary": "Taught backend engineering with Node.js and an introduction to system design.",
+   "link": ""
+  },
+  {
+   "title": "Techstars hackathon, UNILAG",
+   "kind": "Organiser",
+   "event": "Techstars UNILAG",
+   "date": "2025-09-15",
+   "location": "Lagos",
+   "summary": "Co-organised a three-day hackathon with 70+ participants: built the attendance system and coordinated judging and mentorship.",
+   "link": ""
+  },
+  {
+   "title": "Beacon, explained",
+   "kind": "Video",
+   "event": "YouTube",
+   "date": "2026-07-05",
+   "location": "Online",
+   "summary": "An 18-minute system-design video on ordering events from 50,000 concurrent AI agents.",
+   "link": "https://www.youtube.com/watch?v=_SybyOYfqFI"
+  }
+ ],
+ "achievements": [
+  {
+   "title": "Techbro of the Year 2026",
+   "result": "Winner",
+   "kind": "Award",
+   "date": "2026",
+   "org": "Faculty of Computing and Informatics, UNILAG",
+   "summary": "Voted Techbro of the Year by the Faculty of Computing and Informatics at the University of Lagos.",
+   "evidence": "",
+   "featured": true,
+   "photo": "/awards/techbro.jpg",
+   "photoAlt": "The Tech Bro of the Year plaque from the Computing and Informatics Students’ Association, UNILAG"
+  },
+  {
+   "title": "Harvard Health Hackathon",
+   "result": "1st place",
+   "kind": "Hackathon",
+   "date": "2026-04",
+   "summary": "PharmChain, blockchain drug traceability on Hyperledger Fabric. The judges recommended it to directors of healthcare companies.",
+   "evidence": "",
+   "photo": "/awards/hsil.jpg",
+   "photoAlt": "Team FCMF holding the first-place cheque at the Harvard HSIL hackathon"
+  },
+  {
+   "title": "GTCO Squad Hackathon 3.0",
+   "result": "2nd place",
+   "kind": "Hackathon",
+   "date": "2026-05",
+   "summary": "Recivo, voice-AI skill verification with Squad escrow payments, out of 200+ teams and 1,600 participants. Led to a backend internship at GTCO Squad.",
+   "evidence": "https://recivo.vercel.app",
+   "photo": "/awards/squad.jpg",
+   "photoAlt": "The team with the prize board at Squad Hackathon 3.0"
+  },
+  {
+   "title": "Zecathon 6.0",
+   "result": "4th runner-up",
+   "kind": "Hackathon",
+   "date": "",
+   "summary": "Avera, an AI incident command centre that helps banks recover failed transfers.",
+   "evidence": "https://avera-lilac.vercel.app",
+   "photo": "/awards/zenith.jpg",
+   "photoAlt": "The team with the fourth runner-up cheque at Zecathon 6.0, Zenith Bank"
+  },
+  {
+   "title": "AHEAD Hackathon",
+   "result": "1st place",
+   "kind": "Hackathon",
+   "date": "",
+   "summary": "MamaSafe, a pharmacogenomics platform that flags drug-gene interactions to help pregnant women choose safer medication.",
+   "evidence": "",
+   "photo": "/awards/ahead.jpg",
+   "photoAlt": "On stage with the organisers at the AHEAD hackathon"
+  },
+  {
+   "title": "AWS Hackathon",
+   "result": "3rd place",
+   "kind": "Hackathon",
+   "date": "",
+   "summary": "BizPulse, an AI business-intelligence co-pilot on an end-to-end AWS data pipeline.",
+   "evidence": "https://biz-pulse.vercel.app"
+  },
+  {
+   "title": "Bloomberg Engineering Academy",
+   "result": "Selected",
+   "kind": "Fellowship",
+   "date": "",
+   "summary": "A competitive programme training engineers for global internships and software engineering careers.",
+   "evidence": ""
+  },
+  {
+   "title": "First Class Muslim Foundation",
+   "result": "Scholar",
+   "kind": "Scholarship",
+   "date": "",
+   "summary": "Scholarship recipient.",
+   "evidence": ""
+  }
+ ],
+ "volunteering": [
+  {
+   "org": "Engineering Career Expo",
+   "role": "Build with Paystack Facilitator",
+   "type": "Volunteer",
+   "start": "2025-12",
+   "end": "2026-05",
+   "location": "Remote",
+   "summary": "Taught payments-integrated full-stack development.",
+   "highlights": [
+    "Mentored 70+ student developers on backend fundamentals and full-stack architecture with Node.js, React and the Paystack API.",
+    "Took student projects from design to live deployment and ran capstone showcases with Paystack's engineering team."
+   ],
+   "tech": [
+    "Node.js",
+    "React",
+    "Paystack API"
+   ]
+  },
+  {
+   "org": "Striche.AI",
+   "role": "Backend & AI Engineer",
+   "type": "Volunteer",
+   "start": "2025-05",
+   "end": "2025-10",
+   "location": "Remote, UK",
+   "summary": "Autonomous agents for enterprise operations.",
+   "highlights": [
+    "Built the backend of an SDA planning engine with Django, LangGraph and DeepAgents.",
+    "Implemented multi-agent workflows for dynamic task planning, context propagation and execution.",
+    "Improved agent response accuracy about 40% with better graph orchestration, and cut cycle latency about 25% with async tasks and caching."
+   ],
+   "tech": [
+    "Python",
+    "Django",
+    "LangGraph",
+    "LangChain",
+    "Celery",
+    "Redis"
+   ]
+  },
+  {
+   "org": "Teenovatex Labs",
+   "role": "Lead Software Architect",
+   "type": "Volunteer",
+   "start": "2025-04",
+   "end": "",
+   "location": "Lagos",
+   "summary": "A tech NGO for young builders.",
+   "highlights": [
+    "Set the technical direction and ran developer meetups and hands-on builder sessions.",
+    "Created and taught AI masterclasses."
+   ],
+   "tech": []
+  },
+  {
+   "org": "Searchbox Labs",
+   "role": "Backend Engineer",
+   "type": "Volunteer",
+   "start": "2025-01",
+   "end": "2025-05",
+   "location": "Remote",
+   "summary": "Multiplayer games with on-chain assets.",
+   "highlights": [
+    "Built a multiplayer game backend in Go that held 100+ concurrent players, using gRPC bidirectional streaming, Protocol Buffers and connection pooling.",
+    "Built Django and PostgreSQL services that validate and sync on-chain transaction data, with reconciliation, idempotent updates and failure recovery."
+   ],
+   "tech": [
+    "Go",
+    "gRPC",
+    "Python",
+    "Django",
+    "PostgreSQL"
+   ]
+  },
+  {
+   "org": "The Bulb Africa",
+   "role": "Software Engineer Intern",
+   "type": "Volunteer",
+   "start": "2023-08",
+   "end": "2024-01",
+   "location": "Lagos",
+   "summary": "Where it started.",
+   "highlights": [
+    "Built and optimised 5+ Django backend services with cross-functional product teams.",
+    "Co-wrote API documentation and fixed 20+ core bugs."
+   ],
+   "tech": [
+    "Python",
+    "Django",
+    "PostgreSQL"
+   ]
+  }
+ ],
+ "stack": [
+  "Python",
+  "Go",
+  "TypeScript",
+  "Rust",
+  "C#",
+  "JavaScript",
+  "PostgreSQL",
+  "Django",
+  "FastAPI",
+  "Node.js",
+  "NestJS",
+  "React",
+  "Next.js",
+  "Redis",
+  "Kafka",
+  "Docker",
+  "Kubernetes",
+  "Google Cloud",
+  "LangChain",
+  "Celery",
+  "MongoDB",
+  "Nginx",
+  "GitHub Actions",
+  "Solidity",
+  "Swift"
+ ],
+ "tally": [
+  "8× hackathon winner",
+  "2× founder"
+ ],
+ "tallyPhoto": {
+  "photo": "/awards/more.jpg",
+  "photoAlt": "Koded presenting a Gemini app-building demo to a room",
+  "title": "& many more wins"
+ }
+}

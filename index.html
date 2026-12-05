@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Koded — I think a lot and code just as much. Engineering, ideas, an archive and a record." />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet" />
+    <meta name="theme-color" content="#14110E" />
+    <!-- Link previews (WhatsApp, X, LinkedIn, Slack, iMessage, Discord...).
+         %VITE_SITE_URL% comes from .env: these need the live site's full address. -->
+    <link rel="canonical" href="%VITE_SITE_URL%/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Koded" />
+    <meta property="og:locale" content="en_NG" />
+    <meta property="og:url" content="%VITE_SITE_URL%/" />
+    <meta property="og:title" content="Koded, software engineer" />
+    <meta property="og:description" content="I think a lot and code just as much. Backend and distributed systems from Lagos, plus projects, writing and talks." />
+    <meta property="og:image" content="%VITE_SITE_URL%/og-preview.jpg" />
+    <meta property="og:image:secure_url" content="%VITE_SITE_URL%/og-preview.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Koded walking past green stadium seats beside the line: i think a lot and code just as much." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@coder0214h" />
+    <meta name="twitter:creator" content="@coder0214h" />
+    <meta name="twitter:title" content="Koded, software engineer" />
+    <meta name="twitter:description" content="I think a lot and code just as much. Backend and distributed systems from Lagos, plus projects, writing and talks." />
+    <meta name="twitter:image" content="%VITE_SITE_URL%/og-preview.jpg" />
+    <meta name="twitter:image:alt" content="Koded walking past green stadium seats beside the line: i think a lot and code just as much." />
+    <script>
+      (function () {
+        // The site is dark only.
+        document.documentElement.dataset.theme = 'dark'
+        document.documentElement.classList.add('booting')
+      })()
+    </script>
+    <style>
+      /* Loading screen: the mascot dribbling until the site is ready.
+         main.jsx fades it out and removes it. */
+      #boot {
+        position: fixed; inset: 0; z-index: 100;
+        display: grid; place-content: center; justify-items: center; gap: 0.75rem;
+        background: #f3eee6; color: #1a1410;
+        font: 600 0.875rem/1.2 'Schibsted Grotesk', 'Helvetica Neue', Arial, sans-serif;
+        transition: opacity 450ms ease, visibility 0s 450ms;
+      }
+      html[data-theme='dark'] #boot { background: #14110e; color: #f2eadf; }
+      #boot.done { opacity: 0; visibility: hidden; }
+      #boot svg { width: 9.5rem; height: auto; overflow: visible; }
+      #boot p { opacity: 0.6; letter-spacing: 0.01em; }
+      .m-skin { fill: #6b4226; }
+      .m-dark { fill: #1a1410; }
+      html[data-theme='dark'] .m-dark { fill: #4a3a2e; }
+      html[data-theme='dark'] .m-floor { stroke: #3b332b; }
+      .m-floor { stroke: #cfc6b8; stroke-width: 2; stroke-linecap: round; }
+      .m-shadow { fill: rgb(0 0 0 / 0.18); }
+      .m-body { animation: m-bob 0.62s ease-in-out infinite; }
+      .m-arm { transform-origin: 90px 97px; animation: m-arm 0.62s ease-in-out infinite; }
+      .m-ball { transform-box: fill-box; transform-origin: 50% 100%; animation: m-ball 0.62s infinite; }
+      .m-ball-shadow { transform-box: fill-box; transform-origin: 50% 50%; animation: m-sh 0.62s infinite; }
+      @keyframes m-ball {
+        0%   { transform: translateY(0); animation-timing-function: cubic-bezier(.55,0,1,.45); }
+        46%  { transform: translateY(57px) scale(1, 1); }
+        52%  { transform: translateY(57px) scale(1.14, 0.84); animation-timing-function: cubic-bezier(0,.55,.45,1); }
+        58%  { transform: translateY(54px) scale(1, 1); }
+        100% { transform: translateY(0); }
+      }
+      @keyframes m-sh { 0%, 100% { transform: scale(0.45); opacity: 0.5; } 50% { transform: scale(1); opacity: 1; } }
+      @keyframes m-arm { 0%, 100% { transform: rotate(-4deg); } 18% { transform: rotate(16deg); } 55% { transform: rotate(4deg); } }
+      @keyframes m-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(2.5px); } }
+      @media (prefers-reduced-motion: reduce) { #boot * { animation: none !important; } }
+    </style>
+    <link rel="preload" as="image" href="/hero.jpg" />
+    <title>Koded</title>
+  </head>
+  <body>
+    <div id="boot" role="status" aria-label="Loading">
+      <svg viewBox="0 0 160 200" aria-hidden="true">
+        <line class="m-floor" x1="14" y1="189" x2="146" y2="189" />
+        <ellipse class="m-shadow" cx="70" cy="189" rx="30" ry="4" />
+        <ellipse class="m-shadow m-ball-shadow" cx="114" cy="189" rx="12" ry="3" />
+        <g class="m-body">
+          <!-- legs and shoes -->
+          <rect class="m-skin" x="57" y="140" width="9" height="40" rx="4.5" />
+          <rect class="m-skin" x="75" y="140" width="9" height="40" rx="4.5" />
+          <path class="m-dark" d="M50 186c0-5 4-8 9-8h7v9H52c-1 0-2-.5-2-1zM73 178h8c5 0 9 3 9 8 0 .5-1 1-2 1H73z" />
+          <rect x="57" y="173" width="9" height="4" fill="#ff7a2f" />
+          <rect x="75" y="173" width="9" height="4" fill="#ff7a2f" />
+          <!-- shorts -->
+          <path class="m-dark" d="M50 124h41l3 26H74l-3.5-9-3.5 9H47z" />
+          <!-- back arm -->
+          <path class="m-skin" d="M50 96c-6 8-8 18-5 28l7-1c-2-8 0-16 4-22z" />
+          <!-- jersey -->
+          <path d="M52 88h36l4 40H48z" fill="#ff7a2f" />
+          <path d="M62 88h16l-8 9z" class="m-skin" />
+          <text x="70" y="121" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="17" fill="#1a1410">K</text>
+          <!-- head -->
+          <rect class="m-skin" x="65" y="78" width="10" height="10" rx="3" />
+          <circle class="m-skin" cx="70" cy="62" r="21" />
+          <circle class="m-skin" cx="49" cy="64" r="4" />
+          <path class="m-dark" d="M49 58c0-13 9-20 21-20s21 7 21 20c-4-5-12-8-21-8s-17 3-21 8z" />
+          <rect x="49" y="52" width="42" height="6" rx="3" fill="#ff7a2f" />
+          <circle class="m-dark" cx="73" cy="64" r="2.6" />
+          <circle class="m-dark" cx="84" cy="64" r="2.6" />
+          <path d="M74 73c3 2.5 7 2.5 10 0" fill="none" stroke="#1a1410" stroke-width="2" stroke-linecap="round" />
+          <!-- dribbling arm -->
+          <g class="m-arm">
+            <path class="m-skin" d="M87 92l26 22-5 6-25-20z" />
+            <circle cx="88" cy="96" r="7" fill="#ff7a2f" />
+            <circle class="m-skin" cx="113" cy="119" r="5.5" />
+          </g>
+        </g>
+        <!-- ball (same as the site's) -->
+        <g class="m-ball">
+          <svg x="101" y="120" width="26" height="26" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="47" fill="#ff7a2f" />
+            <g fill="none" stroke="#1a1410" stroke-width="5">
+              <circle cx="50" cy="50" r="47" />
+              <path d="M50 3v94M3 50h94" />
+              <path d="M17 17c12 9 18 21 18 33s-6 24-18 33" />
+              <path d="M83 17c-12 9-18 21-18 33s6 24 18 33" />
+            </g>
+          </svg>
+        </g>
+      </svg>
+      <p>Warming up</p>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
