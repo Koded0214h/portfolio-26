@@ -1293,6 +1293,14 @@
  ],
  "writing": [
   {
+   "slug": "building-ship-it",
+   "title": "Behind the scenes: my journey building Ship It",
+   "date": "2026-12-05",
+   "category": "Journal",
+   "summary": "A $1.50 server, one very long night of deploying, and the tool I built so I'd never have that night again.",
+   "url": "https://dev.to/coder0214h/behind-the-scenes-my-journey-building-ship-it-541a"
+  },
+  {
    "slug": "collision-resistant-naming",
    "title": "Designing a collision-resistant deployment naming service",
    "date": "2026-07-19",
