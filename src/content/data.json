@@ -1404,6 +1404,15 @@
    "summary": "A directory that matches open-source projects with developers who want to contribute to them.",
    "url": "https://oss-circle.kodedlabs.com",
    "embed": ""
+  },
+  {
+   "slug": "danfo",
+   "title": "Danfo",
+   "kind": "Web app",
+   "year": "2026",
+   "summary": "Pick your seat on a 3D Lagos to Ibadan danfo drawn entirely in code. Postgres row locks make sure no seat is ever sold twice, even when ten people go for it at once.",
+   "url": "https://github.com/Koded0214h/booking-service",
+   "embed": ""
   }
  ],
  "archive": {
