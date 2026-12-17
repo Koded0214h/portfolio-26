@@ -34,6 +34,8 @@ export default function Home() {
   const { site } = data
   // Selected work: the first five projects, in data.json order.
   const deck = data.projects.slice(0, 5)
+  // Other creations: the playground, minus anything marked `home: false`.
+  const creations = data.playground.filter((t) => t.home !== false)
   const writing = [...data.writing].sort(byDateDesc).slice(0, 4)
   const reading = data.archive.books.filter((b) => b.status === 'Reading')
   // Speaking: the latest talk with a photo, then the three most recent others.
@@ -60,19 +62,26 @@ export default function Home() {
         <ProjectDeck projects={deck} />
       </section>
 
-      {data.playground.length > 0 && (
+      {creations.length > 0 && (
         <section className="home-section" aria-labelledby="h-other">
           <SectionHead id="h-other" title="Other creations" to="/playground" more="Open the playground" />
           <ul className="creations">
-            {data.playground.map((t) => (
-              <li key={t.slug}>
-                <Link to={`/playground#${t.slug}`}>
+            {creations.map((t) => {
+              const card = (
+                <>
                   <span className="creation-kind">{t.kind}</span>
                   <span className="creation-title">{t.title}</span>
                   <span className="creation-summary">{t.summary}</span>
-                </Link>
-              </li>
-            ))}
+                </>
+              )
+              return (
+                <li key={t.slug}>
+                  {t.direct
+                    ? <a href={t.url} target="_blank" rel="noreferrer">{card}</a>
+                    : <Link to={`/playground#${t.slug}`}>{card}</Link>}
+                </li>
+              )
+            })}
           </ul>
         </section>
       )}

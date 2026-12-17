@@ -25,7 +25,7 @@ Almost everything lives in **`src/content/data.json`**:
 | `experience` | Experience page (`end: ""` means present) |
 | `skills` | Skills page. `usedIn` takes project or work slugs and links to them |
 | `writing` | Article metadata. The body goes in `src/content/writing/<slug>.md`, or in a `body` field |
-| `playground` | Playground. Use `url` to link out, `embed` to iframe something, or `builtin` for a React component registered in `src/pages/Archive.jsx` |
+| `playground` | Playground. Use `url` to link out, `embed` to iframe something, or `builtin` for a React component registered in `src/pages/Archive.jsx`. `home: false` keeps it off the homepage; `direct: true` makes its homepage card open `url` instead of the playground |
 | `archive` | `books`, `screen`, `interests` |
 | `speaking`, `achievements` | Ledgers grouped by year |
 
